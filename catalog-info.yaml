@@ -4,6 +4,7 @@ metadata:
   name: "my-demo-app"
   annotations:
     github.com/project-slug: larsvomsee/my-demo-app
+    github.com/user: larsvomsee
 spec:
   type: service
   owner: user:default/guest
